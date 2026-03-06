@@ -1,5 +1,5 @@
-
-# TheMusicAppUI 
+-Ritul is practising
+i TheMusicAppUI 
 
 This is a simple music app UI built using Android Studio (Kotlin)
 
